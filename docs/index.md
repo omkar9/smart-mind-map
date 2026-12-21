@@ -19,3 +19,6 @@ Publisher details:
 
 Expected URL pattern:
 - `https://omkar9.github.io/smart-mind-map/`
+
+## Study blog
+- [Chapter mind maps and revision guides](blog/index.md)
