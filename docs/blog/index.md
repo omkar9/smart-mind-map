@@ -14,6 +14,7 @@ Make maps like these from your own notes:
 
 ## Posts
 <!-- POSTS: newest first. The content-writer agent adds one line per post below. -->
+- 2026-12-26: [Acids, Bases and Salts Mind Map (Class 10 / NEET): Revise in 10 Minutes](2026-12-26-acids_bases_salts.md) · [हिंदी](2026-12-26-acids_bases_salts-hi.md)
 - 2026-12-25: [Water Cycle Mind Map (Class 9–11 Geography): Revise in 10 Minutes](2026-12-25-water_cycle.md) · [हिंदी](2026-12-25-water_cycle-hi.md)
 - 2026-12-24: [Cell Organelles Mind Map (Class 9 / NEET): Revise in 10 Minutes](2026-12-24-cell_organelles.md) · [हिंदी](2026-12-24-cell_organelles-hi.md)
 - 2026-12-22: [Newton's Laws of Motion Mind Map (Class 9 / NEET): Revise in 10 Minutes](2026-12-22-newtons_laws.md) · [हिंदी](2026-12-22-newtons_laws-hi.md)
